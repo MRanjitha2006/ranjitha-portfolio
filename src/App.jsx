@@ -80,7 +80,8 @@ const achievements = [
   },
   {
     title: "Saveetha University Hackathon",
-    description: "Represented the institution as a hackathon participant in 2025.",
+    description:
+      "Represented the institution as a hackathon participant in 2025.",
     icon: "💡",
   },
 ];
@@ -143,6 +144,16 @@ function App() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  const navigation = [
+    "Home",
+    "About",
+    "Skills",
+    "Projects",
+    "Achievements",
+    "Gallery",
+    "Contact",
+  ];
+
   return (
     <div className="portfolio">
 
@@ -162,15 +173,7 @@ function App() {
         </button>
 
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
-          {[
-            "Home",
-            "About",
-            "Skills",
-            "Projects",
-            "Achievements",
-            "Gallery",
-            "Contact",
-          ].map((item) => (
+          {navigation.map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
@@ -191,6 +194,7 @@ function App() {
         {/* HERO SECTION */}
         <section className="hero section" id="home">
           <div className="hero-content">
+
             <div className="availability">
               <span className="status-dot"></span>
               PRE-FINAL YEAR IT STUDENT
@@ -199,7 +203,7 @@ function App() {
             <p className="hero-intro">Hello, I'm</p>
 
             <h1>
-              Ranjitha <span>M.</span>
+              Ranjitha <span>M</span>
             </h1>
 
             <h2>
@@ -346,6 +350,7 @@ function App() {
               <h3>B.Tech – Information Technology</h3>
               <h4>Sri Manakula Vinayagar Engineering College</h4>
               <p>Puducherry, India</p>
+
               <div className="education-details">
                 <span>2024 – 2028</span>
                 <span>CGPA: 8.34/10</span>
@@ -368,7 +373,9 @@ function App() {
                 <span className="skill-number">
                   {String(index + 1).padStart(2, "0")}
                 </span>
+
                 <h3>{skill.title}</h3>
+
                 <div className="skill-tags">
                   {skill.items.map((item) => (
                     <span key={item}>{item}</span>
@@ -448,17 +455,17 @@ function App() {
 
         {/* CERTIFICATES AND EVENTS GALLERY */}
         <section className="section proof-section" id="gallery">
-
           <div className="section-heading">
             <p className="section-label">MY JOURNEY & EXPERIENCES</p>
             <h2>Certificates & <span>Event Gallery</span></h2>
+
             <p>
               A collection of my certifications, achievements,
               competitions and memorable experiences.
             </p>
           </div>
 
-          {/* CERTIFICATES GALLERY */}
+          {/* CERTIFICATES */}
           <div className="gallery-subheading">
             <h3>My Certifications</h3>
             <p>Learning achievements and certificates from my journey.</p>
@@ -483,6 +490,7 @@ function App() {
                 <div className="proof-info">
                   <h3>{certificate.title}</h3>
                   <p>{certificate.description}</p>
+
                   <a
                     href={certificate.image}
                     target="_blank"
@@ -496,7 +504,7 @@ function App() {
             ))}
           </div>
 
-          {/* EVENTS GALLERY */}
+          {/* EVENTS */}
           <div className="gallery-subheading event-heading">
             <h3>Events & Hackathons</h3>
             <p>
@@ -523,6 +531,7 @@ function App() {
                 <div className="proof-info">
                   <h3>{event.title}</h3>
                   <p>{event.description}</p>
+
                   <a
                     href={event.image}
                     target="_blank"
@@ -535,7 +544,6 @@ function App() {
               </div>
             ))}
           </div>
-
         </section>
 
         {/* CONTACT */}
@@ -591,7 +599,7 @@ function App() {
           RM<span>.</span>
         </a>
 
-        <p>Designed & Built by Ranjitha M. © 2026</p>
+        <p>Designed & Built by Ranjitha M © 2026</p>
 
         <a href="#home">Back to top ↑</a>
       </footer>
