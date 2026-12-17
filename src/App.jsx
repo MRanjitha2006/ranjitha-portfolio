@@ -95,9 +95,29 @@ const certifications = [
 
 const certificateImages = [
   {
-    image: "/certificates/infosys-python.png",
+    image: "/certificates/infosys-python1.png",
     title: "Infosys Springboard",
     description: "Python Certification",
+  },
+  {
+    image: "/certificates/infosys-python.png",
+    title: "Introduction to Python",
+    description: "Course Completion – Infosys Springboard",
+  },
+  {
+    image: "/certificates/claude-101.png",
+    title: "Claude 101",
+    description: "Certificate of Completion – Anthropic",
+  },
+  {
+    image: "/certificates/ai-fluency-capabilities.png",
+    title: "AI Fluency",
+    description: "AI Capabilities & Limitations – Anthropic",
+  },
+  {
+    image: "/certificates/ai-fluency-students.png",
+    title: "AI Fluency for Students",
+    description: "Certificate of Completion – Anthropic",
   },
   {
     image: "/certificates/nptel-python.png",
